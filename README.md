@@ -19,7 +19,7 @@ end: **Welcome → Create Account / Login → Account Settings**.
 
 - React 18 + Vite
 - React Router v6 (client-side routing)
-- Plain CSS (no UI framework) — see `src/index.css` for the full design token set
+- Plain CSS (no UI framework) - see `src/index.css` for the full design token set
 
 ## Run locally
 
@@ -45,5 +45,5 @@ The static output is written to `dist/`.
 - Form validation: the Login button and Create Account button are disabled until all required
   fields are filled in, matching the design's grey/purple button states.
 - The profile photo on the Account Settings screen uses a generated placeholder avatar
-  (ui-avatars.com) since no source image asset was provided — swap `src/pages/Account.jsx`'s
+  (ui-avatars.com) since no source image asset was provided - swap `src/pages/Account.jsx`'s
   `img src` for a real asset if you have one.
